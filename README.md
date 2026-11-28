@@ -196,13 +196,13 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
 
         <p>We, the people of Redovia, establish this Constitution to create a nation founded upon unity, freedom, justice, peace and national pride.</p>
         <p>We pledge to protect our homeland, respect our citizens, preserve our national identity and work towards a prosperous future for all Redovians.</p>
-        <p>With this Constitution, the Republic of Redovia is formally established.</p>
+        <p>With this Constitution, the Federation of Redovia is formally established.</p>
       </div>
       <details class="constitution-article"><summary>Article I – The Nation</summary><div class="constitution-clauses">
-        <p class="clause"><span>1.</span> The official name of the country shall be the Republic of Redovia.</p>
+        <p class="clause"><span>1.</span> The official name of the country shall be the Federation of Redovia.</p>
         <p class="clause"><span>2.</span> Redovia shall be an independent micronation.</p>
         <p class="clause"><span>3.</span> The national colours shall be red and white.</p>
-        <p class="clause"><span>4.</span> The national flag shall feature three red stars and the fleur-de-lis symbol.</p>
+        <p class="clause"><span>4.</span> The national flag shall feature three red or white stars .</p>
         <p class="clause"><span>5.</span> The red poppy shall serve as the national flower.</p>
         <p class="clause"><span>6.</span> The national animal shall be officially recognised as designated by the nation.</p>
       </div></details>
