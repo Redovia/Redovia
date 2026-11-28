@@ -187,7 +187,7 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
     <div class="constitution-heading">
       <div class="kicker">The supreme governing document</div>
       <h2>Official Constitution<br>of Redovia</h2>
-      <p class="lead">The founding principles, institutions, rights, responsibilities, and national symbols of the Fedetation of Redovia.</p>
+      <p class="lead">The founding principles, institutions, rights, responsibilities, and national symbols of the Federation of Redovia.</p>
     </div>
     <article class="constitution-document">
       <div class="constitution-preamble">
@@ -198,6 +198,7 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
         <p>We pledge to protect our homeland, respect our citizens, preserve our national identity and work towards a prosperous future for all Redovians.</p>
         <p>With this Constitution, the Federation of Redovia is formally established.</p>
       </div>
+
       <details class="constitution-article"><summary>Article I – The Nation</summary><div class="constitution-clauses">
         <p class="clause"><span>1.</span> The official name of the country shall be the Federation of Redovia.</p>
         <p class="clause"><span>2.</span> Redovia shall be an independent micronation.</p>
@@ -206,6 +207,7 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
         <p class="clause"><span>5.</span> The red poppy shall serve as the national flower.</p>
         <p class="clause"><span>6.</span> The national animal shall be officially recognised as designated by the nation.</p>
       </div></details>
+
       <details class="constitution-article"><summary>Article II – The Government</summary><div class="constitution-clauses">
         <p class="clause"><span>1.</span> Redovia shall be governed as a Federation.</p>
         <p class="clause"><span>2.</span> The Head of State shall be known as the President of Redovia.</p>
@@ -213,6 +215,7 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
         <p class="clause"><span>4.</span> Government decisions shall be made in the interests of the nation and its citizens.</p>
         <p class="clause"><span>5.</span> The government shall operate according to the principles of fairness, responsibility and transparency.</p>
       </div></details>
+
       <details class="constitution-article"><summary>Article III – The President</summary><div class="constitution-clauses">
         <p class="clause"><span>1.</span> The President shall serve as the highest national representative.</p>
         <p class="clause"><span>2.</span> The President shall protect the Constitution.</p>
@@ -220,6 +223,7 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
         <p class="clause"><span>4.</span> The President shall represent Redovia in diplomatic and ceremonial matters.</p>
         <p class="clause"><span>5.</span> The President shall act in the interests of all Redovian citizens.</p>
       </div></details>
+
       <details class="constitution-article"><summary>Article IV – Citizens&#x27; Rights</summary><div class="constitution-clauses">
         <p>Every citizen of Redovia shall have the following rights:</p>
         <p class="clause"><span>1.</span> Freedom of speech and expression.</p>
@@ -231,6 +235,7 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
         <p class="clause"><span>7.</span> The right to be treated with dignity and respect.</p>
         <p class="clause"><span>8.</span> No citizen shall be discriminated against on the basis of their background, beliefs or identity.</p>
       </div></details>
+
       <details class="constitution-article"><summary>Article V – Citizens&#x27; Responsibilities</summary><div class="constitution-clauses">
         <p>Every Redovian citizen shall be encouraged to:</p>
         <p class="clause"><span>1.</span> Respect the Constitution and national laws.</p>
@@ -239,6 +244,7 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
         <p class="clause"><span>4.</span> Act peacefully and responsibly.</p>
         <p class="clause"><span>5.</span> Contribute positively to the community.</p>
       </div></details>
+
       <details class="constitution-article"><summary>Article VI – National Symbols</summary><div class="constitution-clauses">
         <p>The official national symbols of Redovia shall include:</p>
         <p class="clause"><span>◆</span> National Flag: The red, white and red horizontal flag.</p>
@@ -248,6 +254,7 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
         <p class="clause"><span>◆</span> National Motto: Strength Through Unity.</p>
         <p>These symbols shall represent the unity, identity and heritage of Redovia.</p>
       </div></details>
+
       <details class="constitution-article"><summary>Article VII – Laws and Justice</summary><div class="constitution-clauses">
         <p class="clause"><span>1.</span> All citizens shall be equal under Redovian law.</p>
         <p class="clause"><span>2.</span> Laws shall be established to protect citizens and maintain peace.</p>
@@ -255,14 +262,16 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
         <p class="clause"><span>4.</span> Citizens shall have the right to defend themselves against accusations.</p>
         <p class="clause"><span>5.</span> The government shall uphold justice and fairness.</p>
       </div></details>
+
       <details class="constitution-article"><summary>Article VIII – Amendments</summary><div class="constitution-clauses">
         <p class="clause"><span>1.</span> This Constitution may be amended when necessary.</p>
         <p class="clause"><span>2.</span> Proposed amendments shall be reviewed by the President.</p>
         <p class="clause"><span>3.</span> Major constitutional changes should be approved through a national vote.</p>
         <p class="clause"><span>4.</span> No amendment shall remove the fundamental rights and freedoms of citizens.</p>
       </div></details>
+
       <details class="constitution-article"><summary>Article IX – Final Declaration</summary><div class="constitution-clauses">
-        <p class="clause"><span>1.</span> This Constitution shall serve as the supreme governing document of the Republic of Redovia.</p>
+        <p class="clause"><span>1.</span> This Constitution shall serve as the supreme governing document of the Federation of Redovia.</p>
         <p class="clause"><span>2.</span> All national institutions and citizens shall respect its principles.</p>
         <p class="clause"><span>3.</span> Long live Redovia.</p>
         <p class="clause"><span>4.</span> Unity, Honour, Liberty.</p>
@@ -271,83 +280,6 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
       <div class="constitution-seal">
         <span>FEDERATION OF REDOVIA</span>
         <strong>Unity, Honour, Liberty.</strong>
-      </div>
-    </article>
-  </div>
-</section>
-
-
-<style>
-.decrees-section{padding:78px 24px 88px;background:#fffdfc;border-top:1px solid #eadcda}
-.decrees-wrap{max-width:960px;margin:0 auto}
-.decrees-heading{text-align:center;max-width:700px;margin:0 auto 34px}
-.decree-card{background:#fff;border:1px solid #eadcda;border-top:4px solid #a90008;padding:clamp(22px,4vw,42px);margin:22px 0;box-shadow:0 12px 34px #3a10100a}
-.decree-meta{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#a90008;font-size:.7rem;font-weight:850;letter-spacing:.13em}
-.decree-card h3{font:700 clamp(1.55rem,3vw,2.1rem)/1.15 Georgia,serif;color:#790008;margin:18px 0}
-.decree-card p,.decree-card li{color:#514747}
-.decree-authority{font-weight:750}
-.decree-article{border-top:1px solid #eadcda;margin-top:25px;padding-top:18px}
-.decree-article h4{font:800 .82rem system-ui;letter-spacing:.12em;color:#a90008;margin:0 0 12px}
-.decree-article h5{font:700 1.3rem Georgia,serif;margin:0 0 10px}
-.decree-article ul{padding-left:22px}
-.decree-article li{margin:8px 0}
-.decree-motto{margin-top:28px;padding:20px;background:#a90008;color:white;text-align:center}
-.decree-motto span{display:block;font-size:.72rem;font-weight:850;letter-spacing:.16em}
-.decree-motto strong{display:block;margin-top:7px;font:italic 1.3rem Georgia,serif}
-@media(max-width:600px){.decree-meta{flex-direction:column;gap:5px}}
-</style>
-
-<section class="decrees-section" id="decrees">
-  <div class="decrees-wrap">
-    <div class="decrees-heading">
-      <div class="kicker">Official government publications</div>
-      <h2>National Decrees</h2>
-      <p class="lead">Official declarations and national recognitions of the Federation of Redovia.</p>
-    </div>
-
-    <article class="decree-card">
-      <div class="decree-meta"><span>FEDERATION OF REDOVIA</span><span>OFFICIAL NATIONAL DECREE No. 001</span></div>
-      <h3>Adoption of the National Dog of REDOVIA</h3>
-      <p class="decree-authority">By the authority of the Government of REDOVIA:</p>
-      <p>It is hereby officially declared that the Long-haired Chihuahua–Papillon mix shall be adopted as the National Dog of REDOVIA.</p>
-      <p>This decision recognizes the breed's loyalty, intelligence, charming appearance, courage, and companionship.</p>
-      <p>The National Dog shall represent the values of REDOVIA, including friendship, devotion, bravery, and unity.</p>
-      <p>Furthermore, the National Dog shall be recognized as a beloved national symbol and shall hold a special place in Redovian culture and tradition.</p>
-      <p>All citizens, residents, and institutions of REDOVIA are encouraged to respect, celebrate, and protect this national animal.</p>
-      <p>This decree shall take effect immediately upon its signing and publication.</p>
-      <div class="decree-article">
-        <h4>Article II</h4>
-        <p>The Papillon–Chihuahua mix shall symbolize:</p>
-        <ul>
-          <li><b>Loyalty</b> — Representing devotion and faithfulness to the nation and its people.</li>
-          <li><b>Courage</b> — Demonstrating that bravery is not determined by physical size.</li>
-          <li><b>Intelligence</b> — Representing cleverness, awareness, and adaptability.</li>
-          <li><b>Companionship</b> — Symbolizing friendship, unity, and the importance of community.</li>
-          <li><b>National Pride</b> — Embodying the distinctive character and spirit of Redovia.</li>
-        </ul>
-      </div>
-      <div class="decree-article">
-        <h4>ARTICLE III — NATIONAL RECOGNITION</h4>
-        <p>The Papillon–Chihuahua mix shall be recognized as an official national animal of Redovia.</p>
-        <p>Its image, likeness, and symbolism may be used in national celebrations, government publications, cultural materials, and other official representations of the nation.</p>
-      </div>
-    </article>
-
-    <article class="decree-card">
-      <div class="decree-meta"><span>FEDERATION OF REDOVIA</span><span>NATIONAL DECREE No. 002</span></div>
-      <h3>National Flower and Coat of Arms</h3>
-      <div class="decree-article">
-        <h4>REDOVIAN NATIONAL FLOWER</h4>
-        <h5>Red Rose</h5>
-        <p>The red rose represents Redovia's pride and strength, symbolising the courage, determination and unity of our people. Its deep red petals reflect our nation's passion, honour and unwavering spirit. Like a rose standing tall despite harsh conditions, Redovia remains strong through every challenge, proudly preserving its identity, defending its values and looking towards a brighter future together.</p>
-      </div>
-      <div class="decree-article">
-        <h4>REDOVIAN NATIONAL COAT OF ARMS</h4>
-        <p>The Coat of Arms of Redovia represents the nation's values, heritage and identity. Its red shield symbolises courage and sacrifice, while the white stripe represents peace and equality. At its centre stands the national animal, the dog (chihuahua papillon mix), symbolising loyalty, vigilance and the protective spirit of the Redovian people. The motto, "Strength Through Unity", reflects the nation's founding belief that solidarity and cooperation are the foundations of a strong and prosperous country.</p>
-      </div>
-      <div class="decree-motto">
-        <span>STRENGTH THROUGH UNITY</span>
-        <strong>Together we stand, together we prosper.</strong>
       </div>
     </article>
   </div>
