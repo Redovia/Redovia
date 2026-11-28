@@ -187,7 +187,7 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
     <div class="constitution-heading">
       <div class="kicker">The supreme governing document</div>
       <h2>Official Constitution<br>of Redovia</h2>
-      <p class="lead">The founding principles, institutions, rights, responsibilities, and national symbols of the Republic of Redovia.</p>
+      <p class="lead">The founding principles, institutions, rights, responsibilities, and national symbols of the Fedetation of Redovia.</p>
     </div>
     <article class="constitution-document">
       <div class="constitution-preamble">
@@ -269,7 +269,7 @@ html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grays
       </div></details>
 
       <div class="constitution-seal">
-        <span>REPUBLIC OF REDOVIA</span>
+        <span>FEDERATION OF REDOVIA</span>
         <strong>Unity, Honour, Liberty.</strong>
       </div>
     </article>
